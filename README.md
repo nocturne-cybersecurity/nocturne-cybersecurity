@@ -179,7 +179,7 @@ long_term:
 | --------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- | -------- |
 | 🔑 **[Passcor](https://github.com/nocturne-cybersecurity/Passcor)**                     | Secure password generation and credential-handling experiments using modern hashing practices.            | `Python` |
 | 🗂️ **[Metapython](https://github.com/nocturne-cybersecurity/metapython)**              | Metadata extraction and analysis utility for digital files.                                               | `Python` |
-| 🗄️ **[WDB](https://github.com/nocturne-cybersecurity/SQLijection-Detector)**           | Terminal-oriented database creation and management tooling.                                               | `Python` |
+| 🗄️ **[WDB](https://github.com/nocturne-cybersecurity/WDB)**           | Terminal-oriented database creation and management tooling.                                               | `Python` |
 | 🐍 **[Learn Full Django](https://github.com/nocturne-cybersecurity/LEARN-FULL-DJANGO)** | Practical Django learning environment focused on building real-world web applications from the ground up. | `Django` |
 
 ---
